@@ -1,0 +1,66 @@
+{
+  "trials": 10000,
+  "seed": 67,
+  "elapsed_ms": 87.1,
+  "gate_exec_us": {
+    "median": 3.0,
+    "p95": 5,
+    "max": 29
+  },
+  "dispositions": {
+    "PASS": 1238,
+    "HOLD_UUI": 2838,
+    "REJECT_INVAR": 5924
+  },
+  "invariants": {
+    "crashes": 0,
+    "false_pass": 0,
+    "false_reject": 0,
+    "ds_violations": 0,
+    "conditional_entropy_H": 0
+  },
+  "by_category": {
+    "SCHEMA_FUZZ": {
+      "total": 1619,
+      "PASS": 0,
+      "HOLD_UUI": 0,
+      "REJECT_INVAR": 1619
+    },
+    "LLH03_HASH_MUTATION": {
+      "total": 1427,
+      "PASS": 0,
+      "HOLD_UUI": 0,
+      "REJECT_INVAR": 1427
+    },
+    "LLH04_CADENCE_SQUEEZE": {
+      "total": 1459,
+      "PASS": 0,
+      "HOLD_UUI": 0,
+      "REJECT_INVAR": 1459
+    },
+    "LLH02_COLLISION": {
+      "total": 1410,
+      "PASS": 0,
+      "HOLD_UUI": 1410,
+      "REJECT_INVAR": 0
+    },
+    "LLH01_FLOOD": {
+      "total": 1428,
+      "PASS": 0,
+      "HOLD_UUI": 1428,
+      "REJECT_INVAR": 0
+    },
+    "NOMINAL_MORPH": {
+      "total": 1238,
+      "PASS": 1238,
+      "HOLD_UUI": 0,
+      "REJECT_INVAR": 0
+    },
+    "LLH05_MALFORMED_PAYLOAD": {
+      "total": 1419,
+      "PASS": 0,
+      "HOLD_UUI": 0,
+      "REJECT_INVAR": 1419
+    }
+  }
+}
